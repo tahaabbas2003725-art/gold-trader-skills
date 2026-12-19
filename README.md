@@ -19,7 +19,7 @@
 
 ### Claude Code
 ```
-/plugin marketplace add اسم-المستخدم/gold-trader-skills
+/plugin marketplace add tahaabbas2003725-art/gold-trader-skills
 /plugin install gold-trading@gold-trader-skills
 ```
 
